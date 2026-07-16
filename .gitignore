@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+venv311/
+*.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained model + generated outputs (large binary files - regenerate locally instead)
+outputs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
